@@ -1,4 +1,4 @@
-name: Sindi Langchain4J - Build
+name: Sindi AI Agent2Agent - Build
 
 on:
   push:
@@ -24,7 +24,7 @@ jobs:
     strategy:
       matrix:
         os: [ ubuntu-latest, macos-latest ]
-        java: [17, 21, 24]
+        java: [21,25]
       fail-fast: false
     runs-on: ${{ matrix.os }}
     name: Build with JDK ${{matrix.java}} - ${{ matrix.os }}
